@@ -72,7 +72,7 @@
 
 ## 🤝 Get in touch
 
-If your work overlaps with mine — NLP, explainable AI, applied data science, or optimization — I'd love to hear from you.
+If your work overlaps with mine — AI, ML, Applied Data Science, or Optimization — I'd love to hear from you.
 
 <p align="center">
   <a href="mailto:t.shahedi@uu.nl"><img src="https://img.shields.io/badge/-t.shahedi@uu.nl-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;
