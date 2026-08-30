@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Tina Shahedi <img src="./assets/Hand%20Wave.gif" alt="wave" width="35"/></h1>
 
 <p align="center">
-  <b>Junior Researcher — Methodology & Statistics, Utrecht University</b><br>
-  NLP · Explainable AI · Machine Learning · Statistics · Optimization
+  <b> Research Assistant — Methodology & Statistics, Utrecht University</b><br>
+  AI · Machine Learning · Statistics · Optimization · Data Analysis
 </p>
 
 <p align="center">
@@ -15,18 +15,17 @@
 
 ## 👩🏻‍💻 About me
 
-- 🔭 I work as a **Junior Researcher** in the Methodology & Statistics department at **Utrecht University**
-- 🧠 My recent work is on **NLP and explainable AI** — our paper on the reliability of LLM annotations was published at the **GeBNLP workshop, ACL 2025**
+- 🔭 I work as a **Research Assistant** in the Methodology & Statistics department at **Utrecht University**
+- 🧠 My recent work is on **Machine Learning and AI**.
 - 🎓 I hold an M.Sc. in **Industrial Engineering — Systems Optimization** and a B.Sc. in **Applied Mathematics**
-- 📊 My background spans text mining, machine learning, data analysis, statistics, and mathematical optimization
-- 🌱 I'm currently looking for a **PhD position in NLP**
+- 📊 My background spans machine learning, data analysis, statistics, and mathematical optimization.
 - 🇳🇱 Based in Utrecht — praat Nederlands met me! 😉
 
 ## ✨ Featured work
 
 | Project | Description | Links |
 |---|---|---|
-| **LLM Annotation Reliability** | ACL 2025 (GeBNLP) paper: how much do annotator demographics vs. content drive labeling decisions, and can persona-prompted LLM annotators match human judgments? | [Paper](https://aclanthology.org/2025.gebnlp-1.9/) · [arXiv](https://arxiv.org/abs/2507.13138) · [Project page](https://tina-shahedi.github.io/GeBNLP/) |
+| **LLM/ AI** | ACL 2025 (GeBNLP) paper: how much do annotator demographics vs. content drive labeling decisions, and can persona-prompted LLM annotators match human judgments? | [Paper](https://aclanthology.org/2025.gebnlp-1.9/) · [arXiv](https://arxiv.org/abs/2507.13138) · [Project page](https://tina-shahedi.github.io/GeBNLP/) |
 | **ADS-AI Course Dashboard** | R Shiny dashboard for exploring 3,600+ data science course records at Utrecht University | [Live app](https://tshahedi.shinyapps.io/ads-ai-taskforce/) · [Code](https://github.com/tina-shahedi/ADS-AI-FSBS) |
 | **GCLSC-CE** | Bi-objective MINLP models with NSGA-II for a green closed-loop supply chain with cannibalization effects | [Code](https://github.com/tina-shahedi/GCLSC-CE) |
 | **GCLSC** | Green closed-loop supply chain design for tire remanufacturing under uncertainty (ε-constraint + Grasshopper Optimization) | [Code](https://github.com/tina-shahedi/GCLSC) · [Paper](https://www.jise.ir/article_136455.html) |
