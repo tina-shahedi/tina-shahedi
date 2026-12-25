@@ -14,11 +14,11 @@
 
 ## 👩🏻‍💻 About me
 
-- 🔭 I have been working as a **Research Assistant** in the Methodology & Statistics department at **Utrecht University**
+- 🔭 I have been working as a **Research Assistant** in the Methodology & Statistics department at **Utrecht University**.
 - 🧠 My recent work has focused on **Machine Learning and AI**.
-- 🎓 I hold an M.Sc. in **Industrial Engineering — Systems Optimization** and a B.Sc. in **Applied Mathematics**
+- 🎓 I hold an M.Sc. in **Industrial Engineering — Systems Optimization** and a B.Sc. in **Applied Mathematics**.
 - 📊 My background spans machine learning, data analysis, statistics, and mathematical optimization.
-- 🇳🇱 Based in Utrecht
+- 🇳🇱 Based in Utrecht.
 
 ## ✨ Featured work
 
