@@ -1,7 +1,6 @@
 <h1 align="center">Hi, I'm Tina Shahedi <img src="./assets/Hand%20Wave.gif" alt="wave" width="35"/></h1>
 
 <p align="center">
-  <b> Research Assistant — Methodology & Statistics, Utrecht University</b><br>
   AI · Machine Learning · Statistics · Optimization · Data Analysis
 </p>
 
@@ -15,11 +14,11 @@
 
 ## 👩🏻‍💻 About me
 
-- 🔭 I work as a **Research Assistant** in the Methodology & Statistics department at **Utrecht University**
-- 🧠 My recent work is on **Machine Learning and AI**.
+- 🔭 I worked as a **Research Assistant** in the Methodology & Statistics department at **Utrecht University**
+- 🧠 My recent work was on **Machine Learning and AI**.
 - 🎓 I hold an M.Sc. in **Industrial Engineering — Systems Optimization** and a B.Sc. in **Applied Mathematics**
 - 📊 My background spans machine learning, data analysis, statistics, and mathematical optimization.
-- 🇳🇱 Based in Utrecht — praat Nederlands met me! 😉
+- 🇳🇱 Based in Utrecht
 
 ## ✨ Featured work
 
